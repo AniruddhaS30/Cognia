@@ -3,7 +3,7 @@ import Dashboard from "./pages/Dashboard";
 import PatientProfile from "./pages/PatientProfile";
 import AlertCenter from "./pages/AlertCenter";
 
-const API = "http://127.0.0.1:8080";
+const API = "https://cognia-8r6y.onrender.com";
 
 export default function App() {
     const [page, setPage] = useState("dashboard");
