@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cognia-backend
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        value: AIzaSyC0SLSbdt8PJauXoq9dGCDxlQIaGpMuDMI
+      - key: DATABASE_URL
+        value: sqlite:///./cognia.db
+      - key: CHROMA_PATH
+        value: ./chroma_db
